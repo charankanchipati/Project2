@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Event Planner</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="app-layout">
+
+        <!-- Sidebar -->
+<!-- Top Navigation -->
+
+<nav class="navbar">
+
+    <div class="nav-logo">
+        ✨ AI Event Planner
+    </div>
+
+    <ul class="nav-menu">
+
+        <li class="dropdown">
+
+            <a href="#">
+                Personal Events ▼
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li>Birthday Party</li>
+                <li>Wedding</li>
+                <li>Anniversary</li>
+                <li>Engagement Ceremony</li>
+                <li>Baby Shower</li>
+                <li>House Warming</li>
+                <li>Retirement Party</li>
+
+            </ul>
+
+        </li>
+
+        <li class="dropdown">
+
+            <a href="#">
+                Educational ▼
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li>School Annual Day</li>
+                <li>School Sports Day</li>
+                <li>College Fest</li>
+                <li>Farewell Party</li>
+                <li>Freshers Party</li>
+                <li>Workshops</li>
+                <li>Seminars</li>
+
+            </ul>
+
+        </li>
+
+        <li class="dropdown">
+
+            <a href="#">
+                Corporate ▼
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li>Team Outings</li>
+                <li>Conferences</li>
+                <li>Product Launches</li>
+                <li>Corporate Meetings</li>
+                <li>Award Ceremonies</li>
+
+            </ul>
+
+        </li>
+
+        <li class="dropdown">
+
+            <a href="#">
+                Community ▼
+            </a>
+
+            <ul class="dropdown-menu">
+
+                <li>Cultural Programs</li>
+                <li>Charity Events</li>
+                <li>Music Concerts</li>
+                <li>Sports Tournaments</li>
+                <li>Religious Functions</li>
+
+            </ul>
+
+        </li>
+
+    </ul>
+
+    <div class="nav-right">
+
+        <label class="switch">
+
+            <input
+                type="checkbox"
+                id="themeToggle">
+
+            <span class="slider"></span>
+
+        </label>
+
+    </div>
+
+</nav>
+
+        <!-- Main -->
+
+        <main class="main-content">
+            <div class="welcome-message">
+
+                  
+
+            <div id="chatContainer" class="chat-container">
+                <h1>Hi welcome!</h1>
+
+                
+
+            </div>
+
+            <div class="input-area">
+
+                <form id="eventForm">
+
+                    <div class="form-grid">
+
+                        <input
+                            type="text"
+                            id="eventType"
+                            placeholder="Event Type"
+                            required>
+
+                        <input
+                            type="date"
+                            id="eventDate"
+                            required>
+
+                        <input
+                            type="number"
+                            id="budget"
+                            placeholder="Budget">
+                            
+
+                        <input
+                            type="number"
+                            id="guests"
+                            placeholder="Guests">
+
+                              <select id="accommodation">
+                            <option>Accommodation</option>
+                                <option>5 start hotel</option>
+                                <option>3 star hotel</option>
+                                <option>Budget hotel</option>
+                                <option>Hostel</option>
+                                <option>Guest House</option>
+                                <option>Resort</option>
+                                <option>Bed and Breakfast</option>
+                                <option>Vacation Rental</option>
+                        </select>
+
+                        <input
+                            type="text"
+                            id="location"
+                            placeholder="Location">
+
+                        <input
+                            type="text"
+                            id="venuePreference"
+                            placeholder="Venue Preference">
+
+                        <select id="indoorOutdoor">
+                            <option>Indoor</option>
+                            <option>Outdoor</option>
+                        </select>
+
+                        <input
+                            type="number"
+                            id="rooms"
+                            placeholder="Rooms">
+
+                        <input
+                            type="text"
+                            id="theme"
+                            placeholder="Decoration Theme">
+
+                        <input
+                            type="text"
+                            id="food"
+                            placeholder="food">
+                            
+
+                        <select id="photography">
+                            <option>Photography</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+
+                        <select id="dj">
+                            <option>DJ</option>
+                            <option>Yes</option>
+                            <option>No</option>
+                        </select>
+
+                      
+
+                    </div>
+
+                    <button type="submit">
+                        Generate Event Plan
+                    </button>
+
+                </form>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
